@@ -1,0 +1,67 @@
+/* Layout */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 40px 20px;
+  color: #333;
+}
+
+/* Header */
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+/* Card container */
+.chat-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Individual chat card */
+.chat-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  padding: 20px 24px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.chat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Chat text */
+.chat-card p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #444;
+}
+
+/* Message block */
+.msg {
+  background-color: #e0f7fa;
+  padding: 12px 15px;
+  border-radius: 6px;
+  margin-top: 10px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Receiver info */
+.recev {
+  text-align: right;
+  margin-top: 12px;
+  font-style: italic;
+  color: #666;
+}

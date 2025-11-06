@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini project</title>
+    <link rel="stylesheet" href="style.css">
+       <link rel="stylesheet" href="formstyle.css">
+</head>
+<body>
+    <h1>All Chat</h1>
+    <form action="/chat/new" method="get">
+
+      <button>new chat</button>
+      <br></br>
+    </form>
+
+    <% for (let c of chat){ %>
+        <div class="chat">
+          <p>from :<%= c.from %></p>
+          <div class="msg">
+            <p>msg is: <%=c.msg %></p>
+            <form action="/chat/<%=c._id%> /edit"  method="GET" >
+              <button>Edit </button>
+            </form>
+          </div>  
+          <div class="recev">
+            <p>to :<%=c.to %></p>
+          </div>
+       
+        <hr>
+           <p><%=c.create_at %></p>
+        </div>
+ 
+   <% }%>
+    
+</body>
+</html>
